@@ -1,0 +1,26 @@
+name: SubTVplay
+options:
+  bundleIdPrefix: com.psenda
+targets:
+  SubTVplay:
+    type: application
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources:
+      - SubTVplayApp.swift
+      - ContentView.swift
+      - TVSubtitleServer.swift
+    info:
+      path: Info.plist
+      properties:
+        CFBundleDisplayName: SubTVplay
+        NSLocalNetworkUsageDescription: Odesílání přeložených titulků na televizi po domácí Wi-Fi síti.
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.psenda.subtvplay
+        SWIFT_VERSION: "5.9"
